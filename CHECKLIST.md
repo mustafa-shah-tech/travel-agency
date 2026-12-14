@@ -16,3 +16,11 @@
 - [ ] Backup restore, rollback, TLS, deployment smoke tests and client acceptance verified.
 
 Record evidence and commit SHA for each check; do not mark complete without evidence.
+
+## Mandatory security release gates (Task 11)
+- [ ] Applicable OWASP ASVS Level 2 and selected higher-assurance controls mapped to evidence in SECURITY-PLAN.md.
+- [ ] MFA, recovery, session revocation, CSRF and role/object authorization tested.
+- [ ] Malicious input, request limits, WAF/origin restrictions, TLS/CSP and private cache isolation verified.
+- [ ] Upload quarantine/scanning tested if enabled; otherwise uploads disabled.
+- [ ] Dependency, secret, static and authorized staging dynamic scans reviewed; no unresolved exploitable high/critical findings.
+- [ ] Incident response, alerting and isolated backup restore tested; residual risks reviewed with client.
