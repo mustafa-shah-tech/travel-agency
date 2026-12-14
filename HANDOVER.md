@@ -3,8 +3,10 @@
 Status: awaiting client approval. Planning only; no application, infrastructure, purchase or deployment. Next action: confirm scope, agency branding, domain, hosting, budget, timeline, ownership, privacy and support terms. Record explicit approval in DECISIONS.md before starting ROADMAP.md. At delivery: provide agreed source access, admin training, secure credential transfer, database export, tested restore instructions, deployment guide, domain/hosting ownership and renewal details. No real secrets in repository.
 
 ## Preparation progress
-Tasks 01–05 complete as documentation only. See PRE-APPROVAL-CHECKLIST.md and PRD.md. See COMPETITOR-RESEARCH.md. Next: Task 06 sitemap and navigation. Client approval remains pending; implementation prohibited.
+Tasks 01–06 complete as documentation only. See PRE-APPROVAL-CHECKLIST.md and PRD.md. See COMPETITOR-RESEARCH.md. Next: Task 07 public page wireframes. Client approval remains pending; implementation prohibited.
 
 Task 04 documentation finalized in DESIGN-SPECIFICATION.md, extending UI-UX-BENCHMARK.md. Client branding/sign-off, live visual validation and external skill execution remain pending.
 
 Task 05 proposed stack documented in TECH-STACK.md. Hosting verification in Task 12; no dependencies installed.
+
+Task 06 sitemap and navigation documented in SITEMAP-NAVIGATION.md; nine core public routes, shared inquiry and protected admin routes. No implementation.
