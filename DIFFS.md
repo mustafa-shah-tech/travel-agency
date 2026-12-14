@@ -18,3 +18,5 @@ For subsequent changes record date, task, files, rationale, commit SHA, test evi
 - 2026-12-14: Task 07 public wireframe specifications (7e932b144691bd9164d5feecd383f803a33179ab); checklist and handover updated. Text-only documentation; no rendered UI or runtime tests. Revert documentation commits if required.
 
 - 2026-12-14: Task 08 premium admin wireframes (3787aeed10958ff120d7383fdf5be531d26da362); checklist and handover updated. Text-only documentation, proposed analytics definitions; no visual/runtime tests. Revert documentation commits if required.
+
+- 2026-12-14: Task 09 database schema (1891d75717cd9b6063843e9b476c0253a2e33b4b); checklist and handover updated. Documentation only; no SQL/runtime tests. Revert documentation commits if required.
