@@ -12,3 +12,5 @@ For subsequent changes record date, task, files, rationale, commit SHA, test evi
 - 2026-12-14: Task 04 global benchmark and design baseline (482346e9795bb87290c33e68deea503a82da7b5b); checklist and handover updated. Public content research only, no runtime or visual tests; revert documentation commits if required.
 
 - 2026-12-14: Task 05 stack proposal (feb7d401ea8662bd52ac0c8e91135436b42194e5); architecture, decisions, dependencies, checklist and handover aligned. Official documentation review only; no runtime tests. Revert documentation commits if required.
+
+- 2026-12-14: Task 06 sitemap and navigation (90073c614169e6e72b8723d7d5968c7f2f729f57); checklist and handover updated. Documentation reviewed against PRD and design baseline; no runtime tests. Revert documentation commits if required.
