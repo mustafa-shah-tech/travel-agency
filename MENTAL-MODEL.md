@@ -1,0 +1,3 @@
+# System in plain English
+
+The agency buys tickets independently and provides private quotations. The website collects flight requests, not live inventory or payment. A traveler chooses route, trip type, dates, passenger count and class, and provides contact details. The server validates and stores the request, then notifies the agency. Staff use a secure dashboard to contact customers, quote privately, track status and manage bookings and public content. The public site shows destinations and offers without prices. WhatsApp, phone and email are additional contact channels. Hosting holds the application and database; backups and access controls protect records. This is a proposed design only; client approval is still pending.

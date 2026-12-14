@@ -1,0 +1,3 @@
+# Data flow (proposed)
+
+Public visitor → inquiry form → server validation and abuse checks → database transaction → notification queue → agency email. Return a reference only after successful storage. WhatsApp link opens a conversation; it does not imply automatic database capture. Admin → authenticated session → authorized API → customer/inquiry/booking records → status history and audit log. Inquiry statuses: New, Contacted, Quoted, Confirmed, Cancelled. Define allowed transitions and booking lifecycle before implementation. Public content reads published records only. Never expose private quotations or customer details. Email failures must not discard stored inquiries.
