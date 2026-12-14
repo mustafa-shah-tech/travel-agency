@@ -6,7 +6,7 @@ Status: planning only. Implementation remains blocked until Task 20 is explicitl
 - [x] 02 Product requirements document (PRD.md)
 - [x] 03 Competitor website research
 - [x] 04 UI/UX design research and inspiration
-- [ ] 05 Proposed technology stack
+- [x] 05 Proposed technology stack
 - [ ] 06 Sitemap and navigation
 - [ ] 07 Public page wireframes
 - [ ] 08 Admin dashboard wireframes
@@ -23,6 +23,6 @@ Status: planning only. Implementation remains blocked until Task 20 is explicitl
 - [ ] 19 Final pre-development review
 - [ ] 20 Client approval gate
 
-Progress: 4/20 (20%). Completed tasks are documentation only, not client approval.
+Progress: 5/20 (25%). Completed tasks are documentation only, not client approval.
 
-Evidence: Task 01 commit 6f35cb7032f0f7feb2a198077fde907c3bb20fbd; Task 02 PRD commit 94a306d7be1aa3eb5bab0aa1ea6820727746870a. Task 03 research commit 0b70c3619d52b8690cc6ce7863d08d2a86211cf1. Task 04 design specification 482346e9795bb87290c33e68deea503a82da7b5b. Next: Task 05.
+Evidence: Task 01 commit 6f35cb7032f0f7feb2a198077fde907c3bb20fbd; Task 02 PRD commit 94a306d7be1aa3eb5bab0aa1ea6820727746870a. Task 03 research commit 0b70c3619d52b8690cc6ce7863d08d2a86211cf1. Task 04 design specification 482346e9795bb87290c33e68deea503a82da7b5b. Task 05 stack proposal feb7d401ea8662bd52ac0c8e91135436b42194e5. Next: Task 06.
