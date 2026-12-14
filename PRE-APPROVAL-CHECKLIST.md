@@ -8,7 +8,7 @@ Status: planning only. Implementation remains blocked until Task 20 is explicitl
 - [x] 04 UI/UX design research and inspiration
 - [x] 05 Proposed technology stack
 - [x] 06 Sitemap and navigation
-- [ ] 07 Public page wireframes
+- [x] 07 Public page wireframes
 - [ ] 08 Admin dashboard wireframes
 - [ ] 09 Database schema design
 - [ ] 10 API endpoint specification
@@ -23,6 +23,6 @@ Status: planning only. Implementation remains blocked until Task 20 is explicitl
 - [ ] 19 Final pre-development review
 - [ ] 20 Client approval gate
 
-Progress: 6/20 (30%). Completed tasks are documentation only, not client approval.
+Progress: 7/20 (35%). Completed tasks are documentation only, not client approval.
 
-Evidence: Task 01 commit 6f35cb7032f0f7feb2a198077fde907c3bb20fbd; Task 02 PRD commit 94a306d7be1aa3eb5bab0aa1ea6820727746870a. Task 03 research commit 0b70c3619d52b8690cc6ce7863d08d2a86211cf1. Task 04 design specification 482346e9795bb87290c33e68deea503a82da7b5b. Task 05 stack proposal feb7d401ea8662bd52ac0c8e91135436b42194e5. Task 06 sitemap 90073c614169e6e72b8723d7d5968c7f2f729f57. Next: Task 07.
+Evidence: Task 01 commit 6f35cb7032f0f7feb2a198077fde907c3bb20fbd; Task 02 PRD commit 94a306d7be1aa3eb5bab0aa1ea6820727746870a. Task 03 research commit 0b70c3619d52b8690cc6ce7863d08d2a86211cf1. Task 04 design specification 482346e9795bb87290c33e68deea503a82da7b5b. Task 05 stack proposal feb7d401ea8662bd52ac0c8e91135436b42194e5. Task 06 sitemap 90073c614169e6e72b8723d7d5968c7f2f729f57. Task 07 public wireframes 7e932b144691bd9164d5feecd383f803a33179ab. Next: Task 08.
