@@ -1,0 +1,28 @@
+# Pre-approval master checklist
+
+Status: planning only. Implementation remains blocked until Task 20 is explicitly approved. Tasks 01–19 may produce documentation only.
+
+- [x] 01 Foundation files
+- [x] 02 Product requirements document (PRD.md)
+- [ ] 03 Competitor website research
+- [ ] 04 UI/UX design research and inspiration
+- [ ] 05 Proposed technology stack
+- [ ] 06 Sitemap and navigation
+- [ ] 07 Public page wireframes
+- [ ] 08 Admin dashboard wireframes
+- [ ] 09 Database schema design
+- [ ] 10 API endpoint specification
+- [ ] 11 Authentication and security plan
+- [ ] 12 Hosting compatibility research
+- [ ] 13 SEO strategy
+- [ ] 14 Testing and acceptance criteria
+- [ ] 15 Development master checklist
+- [ ] 16 Deployment and handover plan
+- [ ] 17 Client requirements questionnaire
+- [ ] 18 Quotation and agreement template (no confidential terms)
+- [ ] 19 Final pre-development review
+- [ ] 20 Client approval gate
+
+Progress: 2/20 (10%). Completed tasks are documentation only, not client approval.
+
+Evidence: Task 01 commit 6f35cb7032f0f7feb2a198077fde907c3bb20fbd; Task 02 PRD commit 94a306d7be1aa3eb5bab0aa1ea6820727746870a. Next: Task 03.
