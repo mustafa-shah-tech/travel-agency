@@ -3,7 +3,7 @@
 Status: awaiting client approval. Planning only; no application, infrastructure, purchase or deployment. Next action: confirm scope, agency branding, domain, hosting, budget, timeline, ownership, privacy and support terms. Record explicit approval in DECISIONS.md before starting ROADMAP.md. At delivery: provide agreed source access, admin training, secure credential transfer, database export, tested restore instructions, deployment guide, domain/hosting ownership and renewal details. No real secrets in repository.
 
 ## Preparation progress
-Tasks 01–09 complete as documentation only. See PRE-APPROVAL-CHECKLIST.md and PRD.md. See COMPETITOR-RESEARCH.md. Next: Task 10 API endpoint specification. Client approval remains pending; implementation prohibited.
+Tasks 01–10 complete as documentation only. See PRE-APPROVAL-CHECKLIST.md and PRD.md. See COMPETITOR-RESEARCH.md. Next: Task 11 authentication and security plan. Client approval remains pending; implementation prohibited.
 
 Task 04 documentation finalized in DESIGN-SPECIFICATION.md, extending UI-UX-BENCHMARK.md. Client branding/sign-off, live visual validation and external skill execution remain pending.
 
@@ -16,3 +16,5 @@ Task 07 low-fidelity desktop/mobile page layouts and inquiry states in PUBLIC-WI
 Task 08 Premium Classic Operations Dashboard documented in ADMIN-WIREFRAMES.md, including analytics definitions and responsive workflows. Optional scope enhancements, visual mockups and client approval remain pending.
 
 Task 09 proposed relational model, constraints, transaction rules and dashboard analytics documented in DATABASE-SCHEMA.md. No database or migrations created; identity, booking lifecycle and retention policies pending confirmation.
+
+Task 10 API specification documented in API-SPECIFICATION.md. Proposed contracts only; machine-readable OpenAPI, implementation and contract tests pending approval. Optional features and unresolved database policies remain subject to scope confirmation.
