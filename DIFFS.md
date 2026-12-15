@@ -24,3 +24,5 @@ For subsequent changes record date, task, files, rationale, commit SHA, test evi
 - 2026-12-14: Task 10 API endpoint specification (6d4b0b9858e47fe7e7f56bb742c7be8e3f48e43d); proposed public/admin contracts, analytics and security boundaries. Documentation only; no runtime or contract tests. Revert documentation commits if required.
 
 - 2026-12-14: Task 11 security plan (26ee3a9ad08a9c67f1785a0ab1d9c91dc56c3646); mandatory security release gates recorded in CHECKLIST.md. Documentation only; no controls deployed or security tests executed. Revert documentation commits if required.
+
+- 2026-12-15: Task 12 hosting research (895c43654cd8a32ff508123dbad03a9af04265cd); public vendor documentation and proposed security compatibility gates only. No purchase, provider confirmation or runtime tests. Revert documentation commits if required.
