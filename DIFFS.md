@@ -28,3 +28,5 @@ For subsequent changes record date, task, files, rationale, commit SHA, test evi
 - 2026-12-15: Task 12 hosting research (895c43654cd8a32ff508123dbad03a9af04265cd); public vendor documentation and proposed security compatibility gates only. No purchase, provider confirmation or runtime tests. Revert documentation commits if required.
 
 - 2026-12-15: Task 13 SEO strategy (8dd4cc40c6ed253de6975082897edbc550cf671c); technical/local SEO, structured data, social previews and launch verification documented. No live SEO tests, indexing or account configuration. Revert documentation commits if required.
+
+- 2026-12-15: Task 14 testing and acceptance matrix (91a5cbde471c03d7130a9bbc946d3ec417359aac); planned scenarios, evidence and release gates only. All tests not run. Revert documentation commits if required.
