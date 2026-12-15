@@ -30,3 +30,5 @@ For subsequent changes record date, task, files, rationale, commit SHA, test evi
 - 2026-12-15: Task 13 SEO strategy (8dd4cc40c6ed253de6975082897edbc550cf671c); technical/local SEO, structured data, social previews and launch verification documented. No live SEO tests, indexing or account configuration. Revert documentation commits if required.
 
 - 2026-12-15: Task 14 testing and acceptance matrix (91a5cbde471c03d7130a9bbc946d3ec417359aac); planned scenarios, evidence and release gates only. All tests not run. Revert documentation commits if required.
+
+- 2026-12-15: Tasks 15–19 documentation: development checklist a620e05868eb9c0e1c3b7e279001ca1258d95433; deployment/handover 71f23c48457e4bccb025b451e58f97028d42a0a7; questionnaire 7d96cc819fbc281a67d47a23f45d49f6281df0a3; quotation template b087d075856ae4d13688c06a503aead4bbff9a36; final review 8893fed1adf969ad0815918bc029659bb2789825. Task 20 blank approval procedure 1cf2b81133796aafe78a171fe3f09995f37d8e2d; authorization still pending. Six documents verified on main. No implementation or runtime tests. Revert documentation commits if required.
