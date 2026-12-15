@@ -3,7 +3,7 @@
 Status: awaiting client approval. Planning only; no application, infrastructure, purchase or deployment. Next action: confirm scope, agency branding, domain, hosting, budget, timeline, ownership, privacy and support terms. Record explicit approval in DECISIONS.md before starting ROADMAP.md. At delivery: provide agreed source access, admin training, secure credential transfer, database export, tested restore instructions, deployment guide, domain/hosting ownership and renewal details. No real secrets in repository.
 
 ## Preparation progress
-Tasks 01–11 complete as documentation only. See PRE-APPROVAL-CHECKLIST.md and PRD.md. See COMPETITOR-RESEARCH.md. Next: Task 12 hosting compatibility research. Client approval remains pending; implementation prohibited.
+Tasks 01–12 complete as documentation only. See PRE-APPROVAL-CHECKLIST.md and PRD.md. See COMPETITOR-RESEARCH.md. Next: Task 13 SEO strategy. Client approval remains pending; implementation prohibited.
 
 Task 04 documentation finalized in DESIGN-SPECIFICATION.md, extending UI-UX-BENCHMARK.md. Client branding/sign-off, live visual validation and external skill execution remain pending.
 
@@ -20,3 +20,5 @@ Task 09 proposed relational model, constraints, transaction rules and dashboard 
 Task 10 API specification documented in API-SPECIFICATION.md. Proposed contracts only; machine-readable OpenAPI, implementation and contract tests pending approval. Optional features and unresolved database policies remain subject to scope confirmation.
 
 Task 11 security plan documented in SECURITY-PLAN.md; mandatory release gates added to CHECKLIST.md. MFA schema/API refinements, provider capabilities, retention and role confirmation remain pending. No security controls deployed or tested.
+
+Task 12 hosting research documented in HOSTING-RESEARCH.md. HosterPK Plan III conditional budget candidate; VPS fallback if mandatory security gates cannot be met. Provider confirmation, purchase, runtime testing and client approval pending.
