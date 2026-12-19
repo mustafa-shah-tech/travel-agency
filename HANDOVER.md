@@ -31,3 +31,7 @@ Tasks 15–19 completed as documentation: DEVELOPMENT-CHECKLIST.md (70 unchecked
 
 ## Universal starter kit
 Repository owner approved documentation generalization on 2026-12-15. See UNIVERSAL-TEMPLATE.md for U01–U10, including module registry, configuration, themes, admin/data extensions, mandatory security, per-client onboarding and versioning. Existing Tasks 01–19 and flight inquiry profile retained; Task 20 remains pending for each client. No public pricing under current constraints; no implementation or deployment authorized. Future client projects use separate private repositories, databases and credentials. Read UNIVERSAL-TEMPLATE.md alongside AGENTS.md and existing profile documentation before proposing changes.
+
+## Public repository documentation maintenance (2026-12-20)
+
+An introductory README and repository discovery metadata were added for the planning kit. Documentation links were verified; client approval and implementation gates remain unchanged. No runtime testing or deployment performed.
